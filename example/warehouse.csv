@@ -1,0 +1,7 @@
+﻿id,x,y,type
+EXIT,0,0,exit
+S1,1,1,shelf
+S2,3,1,shelf
+S3,5,2,shelf
+S4,2,4,shelf
+S5,6,4,shelf

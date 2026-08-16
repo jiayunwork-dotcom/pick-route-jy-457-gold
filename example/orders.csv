@@ -1,0 +1,7 @@
+﻿order_id,sku,loc,pick_seconds
+O1,A100,S1,12
+O2,B200,S3,8
+O3,C300,S1,15
+O4,D400,S5,20
+O5,E500,S2,10
+O6,F600,S4,18
